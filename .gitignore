@@ -1,0 +1,5 @@
+firmware/build-*/
+firmware/*.cfg.log
+results/*.log
+.DS_Store
+__pycache__/
